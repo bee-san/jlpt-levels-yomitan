@@ -1,6 +1,6 @@
 # JLPT Levels for Yomitan
 
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 A reproducible Yomitan term-metadata dictionary assigning every normalized Jitendex `(written form, reading)` lexeme to N5, N4, N3, N2, N1, or N0.
 
